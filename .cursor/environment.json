@@ -1,0 +1,20 @@
+{
+  "name": "ERP",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm run dev:server",
+      "description": "ERP REST API (Express + SQLite) with hot reload on http://localhost:3001"
+    },
+    {
+      "name": "client",
+      "command": "npm run dev:client",
+      "description": "Vite React dev server on http://localhost:5173 (proxies /api to the server)"
+    }
+  ],
+  "ports": [
+    { "name": "api", "port": 3001 },
+    { "name": "web", "port": 5173 }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Local SQLite database and data artifacts
+server/data/*.db
+server/data/*.db-*
+server/data/*.sqlite
+
+# Env files
+.env
+.env.local
+*.local
